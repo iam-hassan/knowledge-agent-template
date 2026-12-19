@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@vercel-labs](https://github.com/vercel-labs) in [vercel-labs/knowledge-agent-template](https://github.com/vercel-labs/knowledge-agent-template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 <img src="./assets/banner.jpg" width="100%" alt="Knowledge Agent Template banner" />
 
 <p align="center">
